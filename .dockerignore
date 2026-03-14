@@ -1,0 +1,14 @@
+# Исключаем из контекста сборки для уменьшения размера образа и ускорения
+.git
+.github
+target
+*.md
+Docs
+log
+.env
+.env.*
+!.env.example
+*.log
+.idea
+*.iml
+.vscode

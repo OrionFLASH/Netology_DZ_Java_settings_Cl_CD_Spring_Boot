@@ -1,0 +1,33 @@
+# Сборка
+target/
+build/
+*.jar
+*.war
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Логи и временные файлы
+log/
+*.log
+*.tmp
+*.temp
+.DS_Store
+
+# Секреты и окружение
+.env
+.env.local
+.env.*.local
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+!*.md
